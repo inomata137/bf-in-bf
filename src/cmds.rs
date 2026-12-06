@@ -1,0 +1,9 @@
+pub const END: u8 = b'!';
+pub const INCREMENT: u8 = b'+';
+pub const READ: u8 = b',';
+pub const DECREMENT: u8 = b'-';
+pub const WRITE: u8 = b'.';
+pub const LEFT: u8 = b'<';
+pub const RIGHT: u8 = b'>';
+pub const WHILE: u8 = b'[';
+pub const ENDWHILE: u8 = b']';
